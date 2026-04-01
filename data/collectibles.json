@@ -1,0 +1,151 @@
+{
+  "collectible_types": [
+    {
+      "id": "artifacts",
+      "name": "遗物",
+      "description": "提供世界观和背景故事的各种文件、笔记和物品。",
+      "total_count": 85,
+      "categories": [
+        "军事文件",
+        "个人笔记",
+        "萤火虫材料",
+        "隔离区通知",
+        "个人物品"
+      ]
+    },
+    {
+      "id": "firefly_pendants",
+      "name": "萤火虫吊坠",
+      "description": "萤火虫成员佩戴的狗牌，刻有成员姓名。",
+      "total_count": 30,
+      "locations": "在游戏各处的树枝、尸体或隐藏点找到"
+    },
+    {
+      "id": "training_manuals",
+      "name": "训练手册",
+      "description": "提供制作和生存技能永久升级的书籍。",
+      "total_count": 12,
+      "effects": [
+        "提高匕首耐久",
+        "增加治疗效果",
+        "增强爆炸伤害",
+        "降低制作材料成本"
+      ]
+    },
+    {
+      "id": "comics",
+      "name": "漫画书",
+      "description": "艾莉收集的疫情前漫画书。",
+      "total_count": 14,
+      "series": [
+        "野蛮星光",
+        "破译者",
+        "狼之黎明",
+        "催化剂",
+        "终止冲击",
+        "元素大师",
+        "力量载体",
+        "吸积"
+      ]
+    },
+    {
+      "id": "safes",
+      "name": "保险箱",
+      "description": "需要找到密码才能打开的保险箱。",
+      "total_count": 4
+    }
+  ],
+  "safes": [
+    {
+      "id": "safe_outskirts",
+      "name": "郊区保险箱",
+      "location": "第二章 - 郊区",
+      "chapter": "The Outskirts",
+      "code": "3-43-78",
+      "code_hint": "在商店抽屉里找到的纸条",
+      "contents": ["零件", "弹药"]
+    },
+    {
+      "id": "safe_bills_town",
+      "name": "比尔城镇保险箱",
+      "location": "第三章 - 比尔的城镇",
+      "chapter": "Bill's Town",
+      "code": "5-17-21",
+      "code_hint": " Note to Bob 纸条贴在路障上",
+      "contents": ["零件", "弹药"]
+    },
+    {
+      "id": "safe_pittsburgh_hotel",
+      "name": "匹兹堡酒店保险箱",
+      "location": "第五章 - 匹兹堡 (酒店大厅)",
+      "chapter": "Pittsburgh",
+      "code": "22-10-56",
+      "code_hint": "在上层断裂楼梯的架子上找到",
+      "contents": ["零件", "弹药"]
+    },
+    {
+      "id": "safe_suburbs",
+      "name": "郊区保险箱",
+      "location": "第六章 - 郊区",
+      "chapter": "The Suburbs",
+      "code": "8-21-36",
+      "code_hint": "冰淇淋车附近房子的三层电脑上找到的信件",
+      "contents": ["零件", "弹药"]
+    }
+  ],
+  "firefly_pendants": {
+    "total": 30,
+    "list": [
+      {"name": "大卫·迈克尔·维吉尔", "chapter": "第一章 - 隔离区"},
+      {"name": "本·格鲁克", "chapter": "第一章 - 隔离区"},
+      {"name": "菲利普·刘", "chapter": "第一章 - 隔离区"},
+      {"name": "约瑟夫·伦茨", "chapter": "第二章 - 郊区"},
+      {"name": "迈克尔·基珀", "chapter": "第二章 - 郊区"},
+      {"name": "梅林达·戴维森", "chapter": "第二章 - 郊区"},
+      {"name": "江世耀", "chapter": "第二章 - 郊区"},
+      {"name": "王辉", "chapter": "第三章 - 比尔的城镇"},
+      {"name": "亚历克斯·雷蒙德·文森特", "chapter": "第三章 - 比尔的城镇"},
+      {"name": "彼得·姆罗齐克", "chapter": "第三章 - 比尔的城镇"},
+      {"name": "麦肯齐上校", "chapter": "第五章 - 匹兹堡"},
+      {"name": "拉菲克·I·拉米雷斯", "chapter": "第五章 - 匹兹堡"},
+      {"name": "乔·沃伦", "chapter": "第五章 - 匹兹堡"},
+      {"name": " Nicole Hoo", "chapter": "第六章 - 郊区"},
+      {"name": "里根·弗朗西斯队长", "chapter": "第七章 - 汤米的水坝"},
+      {"name": "布林·麦肯齐", "chapter": "第七章 - 汤米的水坝"},
+      {"name": "罗宾汉", "chapter": "第九章 - 东部大学"},
+      {"name": "T.K.", "chapter": "第九章 - 东部大学"},
+      {"name": "凯瑟琳", "chapter": "第八章 - 湖畔度假村"},
+      {"name": "希望·皮诺", "chapter": "第八章 - 湖畔度假村"},
+      {"name": "亚历山德拉·R·H·皮尔斯", "chapter": "第十章 - 公交站"},
+      {"name": "马修·怀特", "chapter": "第十章 - 萤火虫实验室"},
+      {"name": "肖恩·布兰登", "chapter": "第十章 - 萤火虫实验室"}
+    ]
+  },
+  "trophies": [
+    {
+      "name": "拾荒者",
+      "description": "找到所有收集品",
+      "type": "金奖/白金奖"
+    },
+    {
+      "name": "找到所有萤火虫吊坠",
+      "description": "收集全部30个萤火虫吊坠",
+      "type": "铜奖"
+    },
+    {
+      "name": "全在手册里",
+      "description": "找到所有训练手册",
+      "type": "铜奖"
+    },
+    {
+      "name": "漫画收藏家",
+      "description": "找到所有漫画书",
+      "type": "铜奖"
+    },
+    {
+      "name": "考古学家",
+      "description": "找到所有遗物",
+      "type": "银奖"
+    }
+  ]
+}

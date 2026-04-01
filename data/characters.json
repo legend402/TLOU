@@ -1,0 +1,357 @@
+{
+  "characters": [
+    {
+      "id": "joel_miller",
+      "name": "乔尔·米勒",
+      "english_name": "Joel Miller",
+      "role": "主角",
+      "type": "可操控",
+      "voice_actor": "特洛伊·贝克 (Troy Baker)",
+      "actor_tv": "佩德罗·帕斯卡 (Pedro Pascal)",
+      "age": {
+        "outbreak_day": 32,
+        "main_game": 52
+      },
+      "occupation": "走私者",
+      "background": "在波士顿隔离区工作的冷酷生存者。在疫情爆发当天失去了女儿莎拉。为了生存不惜杀人、勒索和折磨他人。",
+      "personality": ["保护欲强", "务实", "心理创伤", "足智多谋"],
+      "relationships": [
+        {
+          "character": "莎拉·米勒",
+          "relation": "女儿 (已故)"
+        },
+        {
+          "character": "汤米·米勒",
+          "relation": "弟弟"
+        },
+        {
+          "character": "泰丝·塞沃波罗斯",
+          "relation": "搭档和挚友"
+        },
+        {
+          "character": "艾莉·威廉姆斯",
+          "relation": "养女般的重要之人"
+        },
+        {
+          "character": "玛琳",
+          "relation": "敌对"
+        }
+      ],
+      "skills": ["战斗", "生存", "枪械", "近战", "潜行"],
+      "first_appearance": "序章 - 家乡",
+      "status": "存活"
+    },
+    {
+      "id": "ellie_williams",
+      "name": "艾莉·威廉姆斯",
+      "english_name": "Ellie Williams",
+      "role": "双主角",
+      "type": "可操控",
+      "voice_actor": "阿什莉·约翰逊 (Ashley Johnson)",
+      "actor_tv": "贝拉·拉姆齐 (Bella Ramsey)",
+      "age": {
+        "main_game": 14
+      },
+      "occupation": "学生 (前)",
+      "background": "对虫草菌免疫的少女。母亲在生她时去世，后在波士顿的军事学校长大。她的免疫力使她成为人类最后的希望。",
+      "personality": ["好奇", "勇敢", "讽刺", "脆弱", "忠诚"],
+      "relationships": [
+        {
+          "character": "莱莉·阿贝尔",
+          "relation": "挚友和初恋 (已故)"
+        },
+        {
+          "character": "玛琳",
+          "relation": "监护人"
+        },
+        {
+          "character": "乔尔·米勒",
+          "relation": "养父般的重要之人"
+        }
+      ],
+      "skills": ["攀爬", "小体型 (潜行)", "对感染免疫"],
+      "abilities": ["无需防毒面具呼吸孢子", "不会传播感染"],
+      "first_appearance": "第一章 - 隔离区",
+      "status": "存活 (免疫者)"
+    },
+    {
+      "id": "tess_servopoulos",
+      "name": "泰丝·塞沃波罗斯",
+      "english_name": "Tess Servopoulos",
+      "role": "重要配角",
+      "type": "NPC",
+      "voice_actor": "安妮·沃辛 (Annie Wersching)",
+      "actor_tv": "安娜·托夫 (Anna Torv)",
+      "occupation": "走私者",
+      "background": "乔尔在波士顿的走私搭档。冷酷、精明、街头智慧过人。和乔尔有多年的交情。",
+      "personality": ["强硬", "务实", "忠诚"],
+      "relationships": [
+        {
+          "character": "乔尔·米勒",
+          "relation": "搭档和挚友"
+        },
+        {
+          "character": "玛琳",
+          "relation": "生意往来"
+        }
+      ],
+      "first_appearance": "第一章 - 隔离区",
+      "death": {
+        "chapter": "第二章 - 郊区",
+        "cause": "被感染者咬伤，牺牲自己掩护乔尔和艾莉撤退"
+      },
+      "status": "已故"
+    },
+    {
+      "id": "marlene",
+      "name": "玛琳",
+      "english_name": "Marlene",
+      "role": "配角/反派",
+      "type": "NPC",
+      "voice_actor": "梅尔·丹德里奇 (Merle Dandridge)",
+      "actor_tv": "梅尔·丹德里奇",
+      "occupation": "萤火虫组织领袖",
+      "background": "萤火虫组织的领袖，也是艾莉母亲安娜的好友。承诺照顾艾莉，并致力于通过研发疫苗结束压迫。",
+      "personality": ["坚定", "理想主义", "务实"],
+      "relationships": [
+        {
+          "character": "安娜·威廉姆斯",
+          "relation": "好友 (已故)"
+        },
+        {
+          "character": "艾莉·威廉姆斯",
+          "relation": "被监护人"
+        },
+        {
+          "character": "乔尔·米勒",
+          "relation": "敌对"
+        }
+      ],
+      "first_appearance": "第一章 - 隔离区",
+      "death": {
+        "chapter": "第十章 - 萤火虫实验室",
+        "cause": "被乔尔射杀"
+      },
+      "status": "已故"
+    },
+    {
+      "id": "tommy_miller",
+      "name": "汤米·米勒",
+      "english_name": "Tommy Miller",
+      "role": "重要配角",
+      "type": "NPC",
+      "voice_actor": "杰弗里·皮尔斯 (Jeffrey Pierce)",
+      "actor_tv": "加布里埃尔·卢纳 (Gabriel Luna)",
+      "age": {
+        "main_game": "约38岁"
+      },
+      "occupation": "社区领袖",
+      "background": "乔尔的弟弟。曾是萤火虫成员，后因乔尔越来越暴力的生存方式而离开。现在是怀俄明州杰克逊幸存者定居点的领袖。",
+      "personality": ["理想主义", "后悔", "重视家庭"],
+      "relationships": [
+        {
+          "character": "乔尔·米勒",
+          "relation": "哥哥"
+        },
+        {
+          "character": "玛丽亚·米勒",
+          "relation": "妻子"
+        }
+      ],
+      "first_appearance": "序章 - 家乡",
+      "status": "存活"
+    },
+    {
+      "id": "bill",
+      "name": "比尔",
+      "english_name": "Bill",
+      "role": "配角",
+      "type": "NPC",
+      "voice_actor": "W·厄尔·布朗 (W. Earl Brown)",
+      "actor_tv": "尼克·奥弗曼 (Nick Offerman)",
+      "occupation": "生存者",
+      "background": "偏执的生存者，将自己封锁在布满陷阱和防御工事的城镇中。和乔尔过去有过合作。",
+      "personality": ["偏执", "足智多谋", "粗暴"],
+      "relationships": [
+        {
+          "character": "弗兰克",
+          "relation": "伴侣 (已故)"
+        },
+        {
+          "character": "乔尔·米勒",
+          "relation": "前合作伙伴"
+        }
+      ],
+      "location": "马萨诸塞州林肯",
+      "first_appearance": "第三章 - 比尔的城镇",
+      "status": "存活"
+    },
+    {
+      "id": "henry",
+      "name": "亨利",
+      "english_name": "Henry",
+      "role": "配角",
+      "type": "NPC",
+      "voice_actor": "布兰登·斯科特 (Brandon Scott)",
+      "actor_tv": "拉玛·约翰逊 (Lamar Johnson)",
+      "occupation": "幸存者",
+      "background": "和弟弟山姆一起在匹兹堡生存的幸存者。兄弟俩暂时加入乔尔和艾莉的队伍。",
+      "personality": ["保护欲强", "足智多谋", "坚定"],
+      "relationships": [
+        {
+          "character": "山姆",
+          "relation": "弟弟"
+        }
+      ],
+      "first_appearance": "第五章 - 匹兹堡",
+      "death": {
+        "chapter": "第六章 - 郊区",
+        "cause": "被迫杀死被感染的山姆后自杀"
+      },
+      "status": "已故"
+    },
+    {
+      "id": "sam",
+      "name": "山姆",
+      "english_name": "Sam",
+      "role": "配角",
+      "type": "NPC",
+      "voice_actor": "纳吉·杰特 (Nadji Jeter)",
+      "actor_tv": "基冯·伍德沃德 (Keivonn Woodward)",
+      "age": {
+        "main_game": 13
+      },
+      "occupation": "学生 (前)",
+      "background": "亨利的弟弟。和艾莉成为朋友的年轻幸存者。",
+      "personality": ["好奇", "童真", "勇敢"],
+      "relationships": [
+        {
+          "character": "亨利",
+          "relation": "哥哥"
+        },
+        {
+          "character": "艾莉·威廉姆斯",
+          "relation": "朋友"
+        }
+      ],
+      "first_appearance": "第五章 - 匹兹堡",
+      "death": {
+        "chapter": "第六章 - 郊区",
+        "cause": "被感染者咬伤后变异，被亨利杀死"
+      },
+      "status": "已故"
+    },
+    {
+      "id": "david",
+      "name": "大卫",
+      "english_name": "David",
+      "role": "反派",
+      "type": "NPC",
+      "voice_actor": "诺兰·诺斯 (Nolan North)",
+      "actor_tv": "斯科特·谢泼德 (Scott Shepherd)",
+      "occupation": "食人族首领",
+      "background": "食人族团伙的首领，表面上对艾莉友好，实则是怪物。一直在追捕乔尔。",
+      "personality": ["操纵", "掠夺性", "有魅力"],
+      "relationships": [
+        {
+          "character": "乔尔·米勒",
+          "relation": "敌对"
+        },
+        {
+          "character": "艾莉·威廉姆斯",
+          "relation": "执念目标"
+        }
+      ],
+      "first_appearance": "第八章 - 湖畔度假村",
+      "death": {
+        "chapter": "第八章 - 湖畔度假村",
+        "cause": "被艾莉杀死"
+      },
+      "status": "已故"
+    },
+    {
+      "id": "sarah_miller",
+      "name": "莎拉·米勒",
+      "english_name": "Sarah Miller",
+      "role": "配角",
+      "type": "NPC",
+      "voice_actor": "哈娜·海耶斯 (Hana Hayes)",
+      "actor_tv": "尼科·帕克 (Nico Parker)",
+      "age": {
+        "death": 12
+      },
+      "background": "乔尔的女儿，在疫情爆发当天死亡。",
+      "personality": ["天真", "体贴", "可爱"],
+      "relationships": [
+        {
+          "character": "乔尔·米勒",
+          "relation": "父亲"
+        },
+        {
+          "character": "汤米·米勒",
+          "relation": "叔叔"
+        }
+      ],
+      "first_appearance": "序章 - 家乡",
+      "death": {
+        "chapter": "序章 - 家乡",
+        "cause": "疫情爆发时被士兵射杀"
+      },
+      "status": "已故"
+    },
+    {
+      "id": "riley_abel",
+      "name": "莱莉·阿贝尔",
+      "english_name": "Riley Abel",
+      "role": "配角",
+      "type": "NPC",
+      "voice_actor": "雅妮·金 (Yaani King)",
+      "actor_tv": "斯托姆·里德 (Storm Reid)",
+      "age": {
+        "death": 16
+      },
+      "background": "艾莉在军事学校的好友。两人一起被感染者咬伤，但只有艾莉存活下来。",
+      "personality": ["叛逆", "忠诚", "勇敢"],
+      "relationships": [
+        {
+          "character": "艾莉·威廉姆斯",
+          "relation": "挚友和初恋"
+        },
+        {
+          "character": "玛琳",
+          "relation": "前导师"
+        }
+      ],
+      "first_appearance": "遗落 DLC",
+      "death": {
+        "chapter": "遗落 DLC",
+        "cause": "被感染者咬伤后死于感染"
+      },
+      "status": "已故"
+    },
+    {
+      "id": "maria_miller",
+      "name": "玛丽亚·米勒",
+      "english_name": "Maria Miller",
+      "role": "配角",
+      "type": "NPC",
+      "voice_actor": "阿什莉·斯科特 (Ashley Scott)",
+      "actor_tv": "鲁蒂娜·韦斯利 (Rutina Wesley)",
+      "occupation": "社区领袖",
+      "background": "汤米的妻子，杰克逊定居点的共同领袖。",
+      "personality": ["领导力", "同情心", "坚强"],
+      "relationships": [
+        {
+          "character": "汤米·米勒",
+          "relation": "丈夫"
+        },
+        {
+          "character": "乔尔·米勒",
+          "relation": "大伯"
+        }
+      ],
+      "first_appearance": "第七章 - 汤米的水坝",
+      "status": "存活"
+    }
+  ]
+}

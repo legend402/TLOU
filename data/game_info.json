@@ -1,0 +1,74 @@
+{
+  "version": "1.0.0",
+  "game": {
+    "title": "最后生还者 第一部",
+    "original_title": "The Last of Us",
+    "english_title": "The Last of Us Part I",
+    "genre": ["动作冒险", "生存恐怖"],
+    "developer": "顽皮狗 (Naughty Dog)",
+    "publisher": "索尼互动娱乐 (Sony Interactive Entertainment)",
+    "platforms": [
+      {
+        "platform": "PlayStation 3",
+        "release_date": "2013年6月14日"
+      },
+      {
+        "platform": "PlayStation 4",
+        "release_date": "2014年7月29日",
+        "version": "重制版"
+      },
+      {
+        "platform": "PlayStation 5",
+        "release_date": "2022年9月2日",
+        "version": "第一部 (完全重制)"
+      },
+      {
+        "platform": "Windows",
+        "release_date": "2023年3月28日",
+        "version": "第一部 (完全重制)"
+      }
+    ],
+    "creators": {
+      "creative_director": "尼尔·德鲁克曼 (Neil Druckmann)",
+      "game_director": "布鲁斯·斯特拉利 (Bruce Straley)",
+      "writer": ["尼尔·德鲁克曼", "哈莉·格罗斯"],
+      "composer": "古斯塔沃·桑塔奥拉拉 (Gustavo Santaolalla)"
+    },
+    "story": {
+      "setting": "2033年，疫情后的美国",
+      "premise": "在虫草菌疫情爆发摧毁文明的20年后，走私者乔尔受萤火虫组织委托，护送对感染免疫的14岁少女艾莉穿越疫情后的美国。萤火虫相信艾莉的免疫力可以帮助研发疫苗。",
+      "themes": ["生存", "爱", "失去", "道德", "牺牲", "希望"]
+    },
+    "gameplay": {
+      "perspective": "第三人称",
+      "player_count": "1人",
+      "esrb_rating": "M级 (17岁以上)",
+      "main_features": [
+        "近战和远程战斗",
+        "潜行机制",
+        "资源制作",
+        "武器升级",
+        "AI伙伴系统"
+      ]
+    },
+    "reception": {
+      "metacritic_ps3": 95,
+      "metacritic_ps4": 95,
+      "metacritic_ps5": 89,
+      "metacritic_pc": 59,
+      "sales": "截至2023年，系列总销量超过3700万份",
+      "awards": [
+        "年度游戏 (多家媒体)",
+        "英国电影学院游戏奖 (BAFTA)",
+        "D.I.C.E. 大奖",
+        "游戏开发者选择奖"
+      ]
+    },
+    "additional_content": {
+      "dlc": ["最后生还者：遗落 (Left Behind)"],
+      "remake": "最后生还者 第一部 (2022)",
+      "sequel": "最后生还者 第二部 (2020)",
+      "tv_adaptation": "HBO电视剧 (2023-2025)"
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "crafting_materials": [
+    {
+      "id": "alcohol",
+      "name": "酒精",
+      "english_name": "Alcohol",
+      "description": "异丙醇瓶或威士忌等酒类。用于医疗和爆炸物制作。",
+      "category": "医疗/化学",
+      "crafting_uses": [
+        {
+          "item": "医疗包",
+          "materials": ["酒精", "破布"]
+        },
+        {
+          "item": "燃烧瓶",
+          "materials": ["酒精", "破布"]
+        }
+      ],
+      "max_carry": 3
+    },
+    {
+      "id": "binding",
+      "name": "绑带",
+      "english_name": "Binding",
+      "description": "胶带或运动绷带，用于将物品绑在一起。",
+      "category": "工具",
+      "crafting_uses": [
+        {
+          "item": "匕首",
+          "materials": ["绑带", "刀片"]
+        },
+        {
+          "item": "近战升级",
+          "materials": ["绑带", "刀片", "近战武器"]
+        }
+      ],
+      "max_carry": 3
+    },
+    {
+      "id": "blade",
+      "name": "刀片",
+      "english_name": "Blade",
+      "description": "剪刀、修枝剪或钉子罐等锋利小物件。",
+      "category": "武器组件",
+      "crafting_uses": [
+        {
+          "item": "匕首",
+          "materials": ["刀片", "绑带"]
+        },
+        {
+          "item": "近战升级",
+          "materials": ["刀片", "绑带", "近战武器"]
+        },
+        {
+          "item": "钉子炸弹",
+          "materials": ["刀片", "爆炸物", "糖"]
+        }
+      ],
+      "max_carry": 3
+    },
+    {
+      "id": "explosive",
+      "name": "爆炸物",
+      "english_name": "Explosive",
+      "description": "装有炸药粉的小袋或肥料袋。",
+      "category": "武器组件",
+      "crafting_uses": [
+        {
+          "item": "钉子炸弹",
+          "materials": ["爆炸物", "刀片", "糖"]
+        },
+        {
+          "item": "烟雾弹",
+          "materials": ["爆炸物", "糖"]
+        }
+      ],
+      "max_carry": 3
+    },
+    {
+      "id": "rag",
+      "name": "破布",
+      "english_name": "Rag",
+      "description": "在环境中找到的布类材料。",
+      "category": "工具",
+      "crafting_uses": [
+        {
+          "item": "医疗包",
+          "materials": ["破布", "酒精"]
+        },
+        {
+          "item": "燃烧瓶",
+          "materials": ["破布", "酒精"]
+        }
+      ],
+      "max_carry": 3
+    },
+    {
+      "id": "sugar",
+      "name": "糖",
+      "english_name": "Sugar",
+      "description": "小包或罐装糖。",
+      "category": "化学",
+      "crafting_uses": [
+        {
+          "item": "烟雾弹",
+          "materials": ["糖", "爆炸物"]
+        },
+        {
+          "item": "钉子炸弹",
+          "materials": ["糖", "爆炸物", "刀片"]
+        }
+      ],
+      "max_carry": 3
+    }
+  ],
+  "craftable_items": [
+    {
+      "id": "health_kit",
+      "name": "医疗包",
+      "english_name": "Health Kit",
+      "category": "消耗品",
+      "description": "恢复乔尔或艾莉的生命值。",
+      "crafting_requirements": {
+        "alcohol": 1,
+        "rag": 1
+      },
+      "max_carry": 3,
+      "use_time": "2秒",
+      "effect": "恢复80%生命值",
+      "notes": "移动时无法使用"
+    },
+    {
+      "id": "molotov_cocktail",
+      "name": "燃烧瓶",
+      "english_name": "Molotov Cocktail",
+      "category": "投掷物",
+      "description": "产生火焰造成持续伤害。对肿胀者极其有效。",
+      "crafting_requirements": {
+        "alcohol": 1,
+        "rag": 1
+      },
+      "max_carry": 3,
+      "damage_type": "火焰",
+      "effect": "区域封锁，持续伤害",
+      "special": "火焰持续可立即杀死肿胀者"
+    },
+    {
+      "id": "shiv",
+      "name": "匕首",
+      "english_name": "Shiv",
+      "category": "近战工具",
+      "description": "临时制作的刀具，用于潜行击杀点击者和打开上锁的门。",
+      "crafting_requirements": {
+        "blade": 1,
+        "binding": 1
+      },
+      "max_carry": 3,
+      "uses": [
+        "点击者即死 (潜行)",
+        "打开上锁的门",
+        "从点击者抓取中挣脱"
+      ],
+      "durability": "使用一次后损坏 (无打磨手册时)",
+      "upgrade": "训练手册：匕首打磨 增加耐久度"
+    },
+    {
+      "id": "nail_bomb",
+      "name": "钉子炸弹",
+      "english_name": "Nail Bomb",
+      "category": "投掷物",
+      "description": "爆炸陷阱，区域内造成大量伤害。",
+      "crafting_requirements": {
+        "explosive": 1,
+        "blade": 1,
+        "sugar": 1
+      },
+      "max_carry": 3,
+      "damage_type": "爆炸",
+      "effect": "区域伤害，可放置为陷阱",
+      "trigger": "靠近引爆或投掷"
+    },
+    {
+      "id": "smoke_bomb",
+      "name": "烟雾弹",
+      "english_name": "Smoke Bomb",
+      "category": "投掷物",
+      "description": "产生烟雾遮蔽视线。",
+      "crafting_requirements": {
+        "sugar": 1,
+        "explosive": 1
+      },
+      "max_carry": 3,
+      "effect": "遮蔽视线",
+      "use_cases": [
+        "逃离战斗",
+        "打断视线",
+        "掩护移动"
+      ]
+    },
+    {
+      "id": "melee_upgrade",
+      "name": "近战升级",
+      "english_name": "Melee Upgrade",
+      "category": "武器升级",
+      "description": "在近战武器上安装刀片增加伤害和耐久。",
+      "crafting_requirements": {
+        "binding": 1,
+        "blade": 1,
+        "melee_weapon": 1
+      },
+      "effect": "多数敌人一击必杀",
+      "uses": "有限次数后损坏 (升级手册可延长)"
+    }
+  ],
+  "training_manuals": [
+    {
+      "id": "manual_shiv",
+      "name": "匕首：打磨",
+      "location": "第三章 - 比尔的城镇 (安全屋酒吧)",
+      "effect": "匕首耐久从1次增加到3次"
+    },
+    {
+      "id": "manual_health",
+      "name": "医疗：夹板固定",
+      "location": "第五章 - 匹兹堡 (独自前行)",
+      "effect": "医疗包恢复量增加20%"
+    },
+    {
+      "id": "manual_melee",
+      "name": "近战：打结",
+      "location": "第五章 - 匹兹堡 (金融区)",
+      "effect": "近战武器升级耐久延长25%"
+    },
+    {
+      "id": "manual_molotov",
+      "name": "燃烧瓶：构造",
+      "location": "第五章 - 匹兹堡 (金融区)",
+      "effect": "燃烧瓶爆炸范围增加25%"
+    },
+    {
+      "id": "manual_bomb",
+      "name": "炸弹：封存",
+      "location": "第六章 - 郊区 (下水道)",
+      "effect": "钉子炸弹爆炸范围增加25%"
+    },
+    {
+      "id": "manual_smoke",
+      "name": "烟雾：化学",
+      "location": "第八章 - 湖畔度假村",
+      "effect": "烟雾弹持续时间延长25%"
+    },
+    {
+      "id": "manual_explosive",
+      "name": "爆炸物：大天使",
+      "location": "第九章 - 东部大学",
+      "effect": "所有爆炸伤害增加25%"
+    },
+    {
+      "id": "manual_medic",
+      "name": "医疗：消毒",
+      "location": "第十章 - 公交站",
+      "effect": "制作医疗包节省1个酒精"
+    },
+    {
+      "id": "manual_shiv2",
+      "name": "匕首：强化",
+      "location": "第十章 - 萤火虫实验室",
+      "effect": "匕首增加一次使用次数"
+    },
+    {
+      "id": "manual_melee2",
+      "name": "近战：技巧",
+      "location": "第十一章 - 杰克逊",
+      "effect": "近战升级节省1个绑带"
+    }
+  ]
+}

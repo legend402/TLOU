@@ -1,0 +1,376 @@
+{
+  "weapons": [
+    {
+      "id": "9mm_pistol",
+      "name": "9毫米手枪",
+      "english_name": "9mm Pistol",
+      "category": "手枪",
+      "type": "副武器",
+      "description": "标准半自动手枪，可靠且在游戏初期即可获得。",
+      "stats": {
+        "damage": "中等",
+        "accuracy": "中等",
+        "rate_of_fire": "中等",
+        "reload_speed": "快",
+        "clip_size": 6
+      },
+      "ammunition": "9毫米子弹",
+      "location": "第一章 - 隔离区 (乔尔初始武器)",
+      "upgradable": true,
+      "upgrade_tiers": [
+        {
+          "tier": 1,
+          "requires": "工具等级1",
+          "upgrades": [
+            {
+              "type": "换弹速度",
+              "levels": 2,
+              "cost_parts": [200, 250]
+            },
+            {
+              "type": "射速",
+              "levels": 2,
+              "cost_parts": [200, 250]
+            },
+            {
+              "type": "弹匣容量",
+              "levels": 2,
+              "cost_parts": [200, 250]
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "requires": "工具等级2",
+          "upgrades": [
+            {
+              "type": "伤害",
+              "levels": 3,
+              "cost_parts": [300, 350, 400]
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "requires": "工具等级3",
+          "upgrades": [
+            {
+              "type": "精准度",
+              "levels": 2,
+              "cost_parts": [500, 600]
+            }
+          ]
+        }
+      ],
+      "first_obtained": "第一章 - 隔离区"
+    },
+    {
+      "id": "revolver",
+      "name": "左轮手枪",
+      "english_name": "Revolver",
+      "category": "手枪",
+      "type": "副武器",
+      "description": "威力强大的六发左轮，伤害高但换弹较慢。",
+      "stats": {
+        "damage": "高",
+        "accuracy": "高",
+        "rate_of_fire": "慢",
+        "reload_speed": "慢",
+        "clip_size": 6
+      },
+      "ammunition": "左轮手枪子弹",
+      "location": "第二章 - 郊区",
+      "upgradable": true,
+      "first_obtained": "第二章 - 郊区"
+    },
+    {
+      "id": "hunting_rifle",
+      "name": "猎枪",
+      "english_name": "Hunting Rifle",
+      "category": "长枪",
+      "type": "主武器",
+      "description": "栓动步枪，射程和伤害优秀，适合爆头。",
+      "stats": {
+        "damage": "非常高",
+        "accuracy": "非常高",
+        "rate_of_fire": "慢",
+        "reload_speed": "中等",
+        "clip_size": 4
+      },
+      "ammunition": "步枪子弹",
+      "location": "第三章 - 比尔的城镇 (教堂地下室)",
+      "upgradable": true,
+      "first_obtained": "第三章 - 比尔的城镇"
+    },
+    {
+      "id": "shotgun",
+      "name": "霰弹枪",
+      "english_name": "Shotgun",
+      "category": "长枪",
+      "type": "主武器",
+      "description": "泵动式霰弹枪，近距离对感染者和人类极具杀伤力。",
+      "stats": {
+        "damage": "非常高",
+        "accuracy": "低",
+        "rate_of_fire": "慢",
+        "reload_speed": "中等",
+        "clip_size": 6
+      },
+      "ammunition": "霰弹枪子弹",
+      "location": "第九章 - 大学 (科学楼)",
+      "upgradable": true,
+      "first_obtained": "第九章 - 东部大学"
+    },
+    {
+      "id": "assault_rifle",
+      "name": "突击步枪",
+      "english_name": "Assault Rifle",
+      "category": "长枪",
+      "type": "主武器",
+      "description": "军用级自动步枪，射速快，弹匣容量大。",
+      "stats": {
+        "damage": "中等",
+        "accuracy": "中等",
+        "rate_of_fire": "非常快",
+        "reload_speed": "中等",
+        "clip_size": 30
+      },
+      "ammunition": "步枪子弹",
+      "location": "第十章 - 公交站",
+      "upgradable": true,
+      "first_obtained": "第十章 - 公交站"
+    },
+    {
+      "id": "bow",
+      "name": "弓",
+      "english_name": "Bow",
+      "category": "长枪",
+      "type": "主武器",
+      "description": "静音武器，适合潜行击杀。射出的箭可回收。",
+      "stats": {
+        "damage": "高",
+        "accuracy": "高",
+        "rate_of_fire": "慢",
+        "reload_speed": "N/A",
+        "clip_size": 1
+      },
+      "ammunition": "箭",
+      "location": "第三章 - 比尔的城镇",
+      "upgradable": true,
+      "features": [
+        "静音击杀",
+        "可回收箭矢",
+        "爆头即死"
+      ],
+      "first_obtained": "第三章 - 比尔的城镇"
+    },
+    {
+      "id": "el_diablo",
+      "name": "魔鬼枪",
+      "english_name": "El Diablo",
+      "category": "手枪",
+      "type": "副武器",
+      "description": "带瞄准镜的大威力手枪。",
+      "stats": {
+        "damage": "非常高",
+        "accuracy": "高",
+        "rate_of_fire": "慢",
+        "reload_speed": "中等",
+        "clip_size": 6
+      },
+      "ammunition": "魔鬼枪子弹",
+      "location": "第五章 - 匹兹堡 (酒店大厅)",
+      "upgradable": true,
+      "first_obtained": "第五章 - 匹兹堡"
+    },
+    {
+      "id": "flamethrower",
+      "name": "火焰喷射器",
+      "english_name": "Flamethrower",
+      "category": "长枪",
+      "type": "特殊武器",
+      "description": "毁灭性武器，持续火焰伤害。对肿胀者极其有效。",
+      "stats": {
+        "damage": "非常高 (持续)",
+        "accuracy": "中等",
+        "rate_of_fire": "持续",
+        "reload_speed": "慢",
+        "clip_size": 100
+      },
+      "ammunition": "火焰喷射器燃料",
+      "location": "第九章 - 大学 (宿舍楼)",
+      "upgradable": true,
+      "features": [
+        "对肿胀者极其有效",
+        "区域控制",
+        "弹药消耗大"
+      ],
+      "first_obtained": "第九章 - 东部大学"
+    },
+    {
+      "id": "shorty",
+      "name": "短枪",
+      "english_name": "Shorty",
+      "category": "手枪",
+      "type": "副武器",
+      "description": "紧凑型霰弹枪，近距离非常有效。",
+      "stats": {
+        "damage": "非常高",
+        "accuracy": "非常低",
+        "rate_of_fire": "中等",
+        "reload_speed": "中等",
+        "clip_size": 2
+      },
+      "ammunition": "霰弹枪子弹",
+      "location": "第八章 - 湖畔度假村",
+      "upgradable": true,
+      "first_obtained": "第八章 - 湖畔度假村"
+    },
+    {
+      "id": "sniper_rifle",
+      "name": "军用狙击枪",
+      "english_name": "Military Sniper",
+      "category": "长枪",
+      "type": "特殊武器",
+      "description": "高威力军用狙击枪，仅在汤米的水坝章节使用。",
+      "stats": {
+        "damage": "非常高",
+        "accuracy": "非常高",
+        "rate_of_fire": "栓动",
+        "reload_speed": "中等",
+        "clip_size": 6
+      },
+      "ammunition": "步枪子弹",
+      "location": "第七章 - 汤米的水坝",
+      "upgradable": false,
+      "features": [
+        "超长射程",
+        "高倍瞄准镜",
+        "多数敌人一枪毙命"
+      ],
+      "first_obtained": "第七章 - 汤米的水坝 (剧情专用)",
+      "notes": "仅在特定剧情段落可用"
+    }
+  ],
+  "melee_weapons": [
+    {
+      "id": "melee_2x4",
+      "name": "木板",
+      "english_name": "2x4 Board",
+      "category": "近战",
+      "type": "临时武器",
+      "description": "可在环境中找到并用作近战武器的木制板材。",
+      "stats": {
+        "damage": "低-中",
+        "durability": "低",
+        "speed": "中等"
+      },
+      "upgradable": true,
+      "upgrade": "可用绑带+刀片升级增加伤害"
+    },
+    {
+      "id": "melee_pipe",
+      "name": "钢管",
+      "english_name": "Lead Pipe",
+      "category": "近战",
+      "type": "临时武器",
+      "description": "金属管，比木板伤害高但最终会损坏。",
+      "stats": {
+        "damage": "中等",
+        "durability": "中等",
+        "speed": "中等"
+      },
+      "upgradable": true
+    },
+    {
+      "id": "melee_bat",
+      "name": "棒球棍",
+      "english_name": "Baseball Bat",
+      "category": "近战",
+      "type": "临时武器",
+      "description": "坚固的木质棒球棍，用于近战。",
+      "stats": {
+        "damage": "中等",
+        "durability": "中等",
+        "speed": "中等"
+      },
+      "upgradable": true
+    },
+    {
+      "id": "melee_hatchet",
+      "name": "短斧",
+      "english_name": "Hatchet",
+      "category": "近战",
+      "type": "临时武器",
+      "description": "单手斧，伤害高。",
+      "stats": {
+        "damage": "高",
+        "durability": "中等",
+        "speed": "快"
+      },
+      "upgradable": true
+    },
+    {
+      "id": "melee_machete",
+      "name": "大砍刀",
+      "english_name": "Machete",
+      "category": "近战",
+      "type": "临时武器",
+      "description": "长刀刃，攻击范围和伤害优秀。",
+      "stats": {
+        "damage": "非常高",
+        "durability": "高",
+        "speed": "快"
+      },
+      "upgradable": false
+    },
+    {
+      "id": "ellie_switchblade",
+      "name": "弹簧刀",
+      "english_name": "Switchblade",
+      "category": "近战",
+      "type": "永久武器",
+      "description": "艾莉的私人小刀，操控艾莉时永久装备。",
+      "stats": {
+        "damage": "低",
+        "durability": "无限",
+        "speed": "快"
+      },
+      "upgradable": false,
+      "features": ["无限耐久", "快速攻击"],
+      "first_obtained": "第六章 - 郊区 (操控艾莉时)"
+    }
+  ],
+  "upgrade_tools": [
+    {
+      "level": 1,
+      "name": "工具等级1",
+      "location": "第三章 - 比尔的城镇 (教堂地下室)",
+      "unlocks": "基础武器升级"
+    },
+    {
+      "level": 2,
+      "name": "工具等级2",
+      "location": "第五章 - 匹兹堡 (独自前行车库)",
+      "unlocks": "中级武器升级"
+    },
+    {
+      "level": 3,
+      "name": "工具等级3",
+      "location": "第七章 - 汤米的水坝 (水电站控制室)",
+      "unlocks": "高级武器升级"
+    },
+    {
+      "level": 4,
+      "name": "工具等级4",
+      "location": "第九章 - 大学 (校园)",
+      "unlocks": "大师级武器升级"
+    },
+    {
+      "level": 5,
+      "name": "工具等级5",
+      "location": "第十章 - 公交站 (地下隧道)",
+      "unlocks": "终极武器升级"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "chapters": [
+    {
+      "id": "prologue",
+      "number": 0,
+      "name": "序章",
+      "subtitle": "家乡",
+      "english_name": "Hometown",
+      "location": "德克萨斯州奥斯汀",
+      "description": "开场序列展示疫情爆发和乔尔失去女儿莎拉。",
+      "year": 2013,
+      "playable_characters": ["乔尔", "莎拉"],
+      "enemies": ["奔跑者", "平民"],
+      "collectibles": {
+        "artifacts": 0,
+        "firefly_pendants": 0,
+        "training_manuals": 0,
+        "comics": 0,
+        "tools": 0
+      }
+    },
+    {
+      "id": "chapter_1",
+      "number": 1,
+      "name": "第一章",
+      "subtitle": "隔离区",
+      "english_name": "The Quarantine Zone",
+      "location": "马萨诸塞州波士顿",
+      "description": "乔尔和泰丝处理当地恶棍罗伯特，并接受走私艾莉出隔离区的任务。",
+      "year": 2033,
+      "playable_characters": ["乔尔"],
+      "sections": ["20年后", "城墙外", "贫民窟", "货船"],
+      "enemies": ["联邦士兵"],
+      "collectibles": {
+        "artifacts": 8,
+        "firefly_pendants": 3,
+        "training_manuals": 0,
+        "comics": 0,
+        "tools": 0
+      },
+      "weapons_obtained": ["9毫米手枪"]
+    },
+    {
+      "id": "chapter_2",
+      "number": 2,
+      "name": "第二章",
+      "subtitle": "郊区",
+      "english_name": "The Outskirts",
+      "location": "波士顿郊区",
+      "description": "乔尔、泰丝和艾莉穿过波士顿郊区，首次遭遇感染者。",
+      "year": 2033,
+      "playable_characters": ["乔尔"],
+      "sections": ["外部", "市中心", "博物馆", "国会大厦"],
+      "enemies": ["奔跑者", "点击者"],
+      "collectibles": {
+        "artifacts": 9,
+        "firefly_pendants": 4,
+        "training_manuals": 0,
+        "comics": 0,
+        "tools": 0
+      },
+      "weapons_obtained": ["左轮手枪"],
+      "notable_events": ["泰丝被咬伤并牺牲自己"]
+    },
+    {
+      "id": "chapter_3",
+      "number": 3,
+      "name": "第三章",
+      "subtitle": "比尔的城镇",
+      "english_name": "Bill's Town",
+      "location": "马萨诸塞州林肯",
+      "description": "乔尔和艾莉前往比尔的防御城镇获取汽车。",
+      "year": 2033,
+      "playable_characters": ["乔尔"],
+      "sections": ["森林", "安全屋", "墓地", "高中逃亡"],
+      "enemies": ["奔跑者", "点击者", "潜行者"],
+      "collectibles": {
+        "artifacts": 11,
+        "firefly_pendants": 3,
+        "training_manuals": 1,
+        "comics": 0,
+        "tools": 1
+      },
+      "weapons_obtained": ["弓", "猎枪"],
+      "new_character": "比尔"
+    },
+    {
+      "id": "chapter_4",
+      "number": 4,
+      "name": "第四章",
+      "subtitle": "匹兹堡",
+      "english_name": "Pittsburgh",
+      "location": "宾夕法尼亚州匹兹堡",
+      "description": "乔尔和艾莉在匹兹堡被猎人伏击，必须杀出城市。",
+      "year": 2033,
+      "playable_characters": ["乔尔"],
+      "sections": ["独自前行", "酒店大厅", "金融区", "逃离城市"],
+      "enemies": ["猎人", "奔跑者", "点击者", "潜行者", "肿胀者"],
+      "collectibles": {
+        "artifacts": 17,
+        "firefly_pendants": 3,
+        "training_manuals": 4,
+        "comics": 4,
+        "tools": 2
+      },
+      "weapons_obtained": ["魔鬼枪"],
+      "new_characters": ["亨利", "山姆"]
+    },
+    {
+      "id": "chapter_5",
+      "number": 5,
+      "name": "第五章",
+      "subtitle": "郊区",
+      "english_name": "The Suburbs",
+      "location": "匹兹堡郊区",
+      "description": "队伍逃离匹兹堡穿过郊区，但遭遇悲剧。",
+      "year": 2033,
+      "playable_characters": ["乔尔", "艾莉"],
+      "sections": ["下水道", "郊区"],
+      "enemies": ["奔跑者", "点击者"],
+      "collectibles": {
+        "artifacts": 7,
+        "firefly_pendants": 1,
+        "training_manuals": 1,
+        "comics": 1,
+        "tools": 0
+      },
+      "notable_events": [
+        "山姆被咬伤并变异",
+        "亨利杀死山姆后自杀"
+      ]
+    },
+    {
+      "id": "chapter_6",
+      "number": 6,
+      "name": "第六章",
+      "subtitle": "汤米的水坝",
+      "english_name": "Tommy's Dam",
+      "location": "怀俄明州杰克逊县",
+      "description": "乔尔和艾莉到达汤米在水电站的定居点。",
+      "year": 2033,
+      "playable_characters": ["乔尔"],
+      "sections": ["水坝", "发电厂"],
+      "enemies": ["强盗"],
+      "collectibles": {
+        "artifacts": 5,
+        "firefly_pendants": 2,
+        "training_manuals": 0,
+        "comics": 2,
+        "tools": 1
+      },
+      "weapons_obtained": ["军用狙击枪 (临时)"],
+      "new_characters": ["汤米", "玛丽亚"]
+    },
+    {
+      "id": "chapter_7",
+      "number": 7,
+      "name": "第七章",
+      "subtitle": "东部大学",
+      "english_name": "The University",
+      "location": "科罗拉多州东部大学",
+      "description": "乔尔和艾莉在大学寻找萤火虫。",
+      "year": 2033,
+      "playable_characters": ["乔尔"],
+      "sections": ["科学楼", "宿舍楼"],
+      "enemies": ["奔跑者", "肿胀者", "强盗"],
+      "collectibles": {
+        "artifacts": 6,
+        "firefly_pendants": 2,
+        "training_manuals": 1,
+        "comics": 2,
+        "tools": 1
+      },
+      "weapons_obtained": ["霰弹枪", "火焰喷射器"],
+      "notable_events": ["乔尔受重伤"]
+    },
+    {
+      "id": "chapter_8",
+      "number": 8,
+      "name": "第八章",
+      "subtitle": "湖畔度假村",
+      "english_name": "Lakeside Resort",
+      "location": "科罗拉多山区度假村",
+      "description": "冬天来临。乔尔从伤势中恢复，艾莉狩猎食物。",
+      "year": 2033,
+      "playable_characters": ["艾莉", "乔尔"],
+      "sections": ["狩猎", "小屋度假村"],
+      "enemies": ["食人族", "奔跑者", "点击者"],
+      "collectibles": {
+        "artifacts": 5,
+        "firefly_pendants": 2,
+        "training_manuals": 1,
+        "comics": 2,
+        "tools": 0
+      },
+      "weapons_obtained": ["短枪"],
+      "notable_events": [
+        "艾莉被食人族捕获",
+        "大卫露出真面目",
+        "艾莉杀死大卫",
+        "乔尔救出艾莉"
+      ],
+      "new_character": "大卫"
+    },
+    {
+      "id": "chapter_9",
+      "number": 9,
+      "name": "第九章",
+      "subtitle": "公交站",
+      "english_name": "Bus Depot",
+      "location": "犹他州盐湖城",
+      "description": "春天到来。乔尔和艾莉穿过盐湖城寻找萤火虫。",
+      "year": 2034,
+      "playable_characters": ["乔尔"],
+      "sections": ["高速出口", "地下隧道"],
+      "enemies": ["奔跑者", "点击者", "肿胀者"],
+      "collectibles": {
+        "artifacts": 5,
+        "firefly_pendants": 1,
+        "training_manuals": 1,
+        "comics": 0,
+        "tools": 1
+      },
+      "weapons_obtained": ["突击步枪"],
+      "notable_events": ["长颈鹿遭遇 - 宁静时刻"]
+    },
+    {
+      "id": "chapter_10",
+      "number": 10,
+      "name": "第十章",
+      "subtitle": "萤火虫实验室",
+      "english_name": "The Firefly Lab",
+      "location": "盐湖城圣玛丽医院",
+      "description": "乔尔和艾莉终于到达萤火虫，但乔尔发现他们计划杀死艾莉制作疫苗。",
+      "year": 2034,
+      "playable_characters": ["乔尔"],
+      "sections": ["医院"],
+      "enemies": ["萤火虫成员"],
+      "collectibles": {
+        "artifacts": 3,
+        "firefly_pendants": 2,
+        "training_manuals": 1,
+        "comics": 0,
+        "tools": 0
+      },
+      "notable_events": [
+        "乔尔得知艾莉必须死才能制作疫苗",
+        "乔尔屠杀萤火虫救出艾莉",
+        "乔尔杀死玛琳",
+        "乔尔对艾莉撒谎"
+      ]
+    },
+    {
+      "id": "chapter_11",
+      "number": 11,
+      "name": "第十一章",
+      "subtitle": "杰克逊",
+      "english_name": "Jackson",
+      "location": "怀俄明州杰克逊",
+      "description": "尾声展示乔尔和艾莉到达汤米的定居点。",
+      "year": 2034,
+      "playable_characters": ["乔尔"],
+      "sections": ["家"],
+      "enemies": [],
+      "collectibles": {
+        "artifacts": 1,
+        "firefly_pendants": 0,
+        "training_manuals": 1,
+        "comics": 0,
+        "tools": 0
+      },
+      "notable_events": [
+        "乔尔和艾莉到达杰克逊",
+        "艾莉质问乔尔的谎言",
+        "游戏结束"
+      ]
+    }
+  ],
+  "key_locations": [
+    {
+      "name": "波士顿隔离区",
+      "type": "隔离区",
+      "description": "军方控制的隔离区之一，乔尔在此居住和工作。"
+    },
+    {
+      "name": "林肯，马萨诸塞州",
+      "type": "城镇",
+      "description": "比尔布满陷阱和防御工事的重兵防守城镇。"
+    },
+    {
+      "name": "匹兹堡",
+      "type": "城市",
+      "description": "被猎人们占领的城市，他们伏击幸存者。"
+    },
+    {
+      "name": "杰克逊，怀俄明州",
+      "type": "定居点",
+      "description": "汤米围绕水电站建立的幸存者社区。"
+    },
+    {
+      "name": "东部大学",
+      "type": "大学",
+      "description": "前萤火虫研究设施，现在被感染者占领。"
+    },
+    {
+      "name": "盐湖城",
+      "type": "城市",
+      "description": "萤火虫主基地所在地，位于圣玛丽医院。"
+    }
+  ]
+}
